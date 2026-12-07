@@ -1,31 +1,27 @@
 # Aurum Money
 
-A fresh, mobile-first personal finance dashboard for Bangladesh, built with React, TypeScript, Vite, Recharts and Lucide.
+A responsive personal-finance frontend for Bangladesh, built with React, TypeScript, Vite, Recharts and Lucide.
 
 ## Run locally
-
 1. Install Node.js 20 or newer.
-2. Run `npm install`.
-3. Run `npm run dev` and open the local URL printed by Vite.
-4. Run `npm run build` to create the production bundle.
+2. Download or clone this repository.
+3. In the project folder run: npm install
+4. Run: npm run dev
+5. Open the local URL printed by Vite.
 
-## Current implementation
+## Build
+Run npm run build, then npm run preview.
 
-- Responsive finance dashboard with balance, income, expenses and savings overview.
-- Cash-flow and spending visualizations.
-- Transaction list with search and income/expense filters.
-- Add transaction form with amount, category, payment method, date and note.
-- Budget overview, savings goals, loans, upcoming bills, reports and preferences screens.
-- BDT currency presentation and Bangladesh-oriented sample content.
+## Implemented in this prototype
+- Responsive desktop and mobile dashboard navigation.
+- Balance, income, expense and savings overview with cash-flow and category charts.
+- Searchable transaction ledger with income/expense filters.
+- Add income/expense modal with category, date, payment method and notes.
+- Budget, savings goals, loans, upcoming bills, reports and settings screens.
+- Bangladesh-oriented BDT presentation.
 
 ## Data and security status
+This is an interactive frontend prototype, not yet a secure production finance service. Sample figures are illustrative. Transactions are currently held in React memory and are lost when the page is refreshed. There is no account registration, cloud sync, database, bank connection, receipt upload or production authentication. Do not enter sensitive real financial information.
 
-This first release is a frontend prototype. It uses illustrative sample data and in-memory React state. Transactions added during a session update the dashboard but are not yet stored permanently or synced to an account. Authentication, a secure backend, database persistence, receipt uploads and scheduled notifications are not yet connected. Do not enter real financial or account credentials into this prototype.
-
-## Planned milestones
-
-1. Validate UI and core interaction flows.
-2. Add authenticated API and strict per-user database isolation.
-3. Persist transactions, budgets, goals, loans and recurring bills.
-4. Add receipt storage, reminder scheduling and export.
-5. Add automated tests, accessibility review and deployment configuration.
+## Publish on GitHub Pages
+Open repository Settings > Pages. Set Build and deployment Source to GitHub Actions. Then open Actions and wait for the Deploy Aurum Money workflow to finish successfully. The intended site URL is https://yousf7810659289-source.github.io/Money-plan/ .
